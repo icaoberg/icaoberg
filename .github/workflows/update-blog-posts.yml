@@ -1,7 +1,7 @@
 name: Latest blog post workflow
 on:
   schedule:
-    - cron: '0 * * * *' # Runs every hour
+    - cron: "15 6 * * *" # Daily
   workflow_dispatch:
 jobs:
   update-readme-with-blog:
@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - uses: gautamkrishnar/blog-post-workflow@1.9.8
         with:
-          feed_list: "https://www.andrew.cmu.edu/user/icaoberg/index.xml"
+          feed_list: "https://www.andrew.cmu.edu/user/icaoberg/post/index.xml"
           max_post_count: 5

@@ -1,17 +1,15 @@
-![Profile Views](https://komarev.com/ghpvc/?username=icaoberg&label=Profile+Views&color=blue&style=flat)
-
-# About Me
+## About Me
 
 ![PSC](https://img.shields.io/badge/Pittsburgh_Supercomputing_Center-0057A8?style=flat&logo=academia&logoColor=white)
 [![Blog](https://img.shields.io/badge/Blog-andrew.cmu.edu-C41230?style=flat&logo=hugo&logoColor=white)](https://www.andrew.cmu.edu/user/icaoberg/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--4004--840X-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-4004-840X)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-icaoberg-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=XvHN0qgAAAAJ&hl=en)
 
-👋 Hi there! I'm a Biomedical Research Software Engineer at the [Pittsburgh Supercomputing Center](https://www.psc.edu/ivan-cao-berg/), where I work in the Biomedical Applications Group on projects.
+👋 Hi, I'm a Biomedical Research Software Engineer in the Biomedical Applications Group at the [Pittsburgh Supercomputing Center](https://www.psc.edu/ivan-cao-berg/).
 
-I love breathing new life into aging tech, contributing to open-source communities, and experimenting with cutting-edge tools that push the boundaries of what's possible in science. My work bridges the gap between complex data and meaningful insight.
+I build the data infrastructure and pipelines behind large-scale biomedical resources, such as the Human BioMolecular Atlas Program and the Brain Image Library. I also help researchers run reproducible, containerized workflows on HPC systems such as Bridges-2.
 
-When I'm not knee-deep in code, you'll find me in the kitchen trying out a new recipe, or dreaming up the next big project. Let's connect and create something extraordinary—together.
+I enjoy modernizing legacy research software and contributing to open source. Outside of work, I'm usually in the kitchen trying a new recipe.
 
 ## Currently Working On
 
@@ -25,11 +23,9 @@ When I'm not knee-deep in code, you'll find me in the kitchen trying out a new r
 <!-- FEATURED-PROJECTS:START -->
 | Project | Description | Language |
 |---------|-------------|----------|
-| [snakemake-tutorial](https://github.com/icaoberg/snakemake-tutorial) | — | Python |
 | [animatediff-examples](https://github.com/icaoberg/animatediff-examples) | Run AnimateDiff text-to-video on Apple Silicon (MPS): conda env, model download script and examples | Shell |
 | [py-ppt2movie](https://github.com/icaoberg/py-ppt2movie) | A simple script that converts PPT files into a movie file | Python |
 | [pittsburgh-weather](https://github.com/icaoberg/pittsburgh-weather) | Get the Pittsburgh weather | Python |
-| [icaoberg](https://github.com/icaoberg/icaoberg) | Fancy README file | — |
 <!-- FEATURED-PROJECTS:END -->
 
 ## Tech Stack
@@ -37,38 +33,33 @@ When I'm not knee-deep in code, you'll find me in the kitchen trying out a new r
 [![Skills](https://skillicons.dev/icons?i=py,bash,docker,linux,git,github,vscode)](https://skillicons.dev)
 
 ![Singularity](https://img.shields.io/badge/Singularity-1A4A7A?style=flat&logo=sylabs&logoColor=white)
+![Snakemake](https://img.shields.io/badge/Snakemake-039475?style=flat)
 ![HPC](https://img.shields.io/badge/HPC-Pittsburgh_Supercomputing_Center-0057A8?style=flat)
 
-## GitHub
+## GitHub Stats
 
-### Streak
+<p>
+  <img src="assets/github-stats.svg" alt="GitHub stats" />
+  <img src="assets/top-langs.svg" alt="Top languages" />
+</p>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=icaoberg&theme=default)](https://github.com/DenverCoder1/github-readme-streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=icaoberg)](https://github.com/DenverCoder1/github-readme-streak-stats)
 
-### Activity
+![Contribution graph snake](https://raw.githubusercontent.com/icaoberg/icaoberg/output/github-contribution-grid-snake.svg)
 
-<!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/icaoberg/snakemake-tutorial/pull/1) in [icaoberg/snakemake-tutorial](https://github.com/icaoberg/snakemake-tutorial)
-2. 💪 Opened PR [#1](https://github.com/icaoberg/snakemake-tutorial/pull/1) in [icaoberg/snakemake-tutorial](https://github.com/icaoberg/snakemake-tutorial)
-3. 🚀 Published release [20260702](https://github.com/CBDatCMU/benchmark-scala/releases/tag/20260702) in [CBDatCMU/benchmark-scala](https://github.com/CBDatCMU/benchmark-scala)
-4. 🔒 Closed issue [#4](https://github.com/CBDatCMU/cluster-documentation/issues/4) in [CBDatCMU/cluster-documentation](https://github.com/CBDatCMU/cluster-documentation)
-5. 🎉 Merged PR [#13](https://github.com/CBDatCMU/cluster-documentation/pull/13) in [CBDatCMU/cluster-documentation](https://github.com/CBDatCMU/cluster-documentation)
-<!--END_SECTION:activity-->
-
-### Streak
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=icaoberg)](https://git.io/streak-stats)
-
-### Contribution Graph
-
-![Snake](https://raw.githubusercontent.com/icaoberg/icaoberg/output/github-contribution-grid-snake.svg)
-
-# Blog
+## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 - [What is Hugging Face?](https://www.andrew.cmu.edu/user/icaoberg/post/2026-08-11-what-is-hugging-face/)
 - [Lustre Components: A Glossary](https://www.andrew.cmu.edu/user/icaoberg/post/2026-08-10-lustre-components-a-glossary/)
 - [What is Lustre?](https://www.andrew.cmu.edu/user/icaoberg/post/2026-08-10-what-is-lustre/)
 - [What is a File System?](https://www.andrew.cmu.edu/user/icaoberg/post/2026-08-08-what-is-a-file-system/)
-- [Availability](https://www.andrew.cmu.edu/user/icaoberg/availability/)
 <!-- BLOG-POST-LIST:END -->
+
+## Recent Activity
+
+<!--START_SECTION:activity-->
+1. 🚀 Published release [20260702](https://github.com/CBDatCMU/benchmark-scala/releases/tag/20260702) in [CBDatCMU/benchmark-scala](https://github.com/CBDatCMU/benchmark-scala)
+2. 🔒 Closed issue [#4](https://github.com/CBDatCMU/cluster-documentation/issues/4) in [CBDatCMU/cluster-documentation](https://github.com/CBDatCMU/cluster-documentation)
+3. 🎉 Merged PR [#13](https://github.com/CBDatCMU/cluster-documentation/pull/13) in [CBDatCMU/cluster-documentation](https://github.com/CBDatCMU/cluster-documentation)
+<!--END_SECTION:activity-->

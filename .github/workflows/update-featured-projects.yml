@@ -2,7 +2,7 @@ name: Featured Projects
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "30 6 * * *"
   workflow_dispatch:
 
 jobs:
@@ -22,10 +22,18 @@ jobs:
 
           token = os.environ["GITHUB_TOKEN"]
           req = Request(
-              "https://api.github.com/users/icaoberg/repos?sort=updated&direction=desc&per_page=5",
+              "https://api.github.com/users/icaoberg/repos?sort=updated&direction=desc&per_page=50",
               headers={"Authorization": f"token {token}"}
           )
           repos = json.loads(urlopen(req).read())
+
+          repos = [
+              r for r in repos
+              if r["name"] != "icaoberg"
+              and not r.get("fork")
+              and not r.get("archived")
+              and r.get("description")
+          ][:5]
 
           table = "| Project | Description | Language |\n|---------|-------------|----------|\n"
           for repo in repos:
