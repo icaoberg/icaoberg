@@ -59,7 +59,7 @@ I enjoy modernizing legacy research software and contributing to open source. Ou
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [20260702](https://github.com/CBDatCMU/benchmark-scala/releases/tag/20260702) in [CBDatCMU/benchmark-scala](https://github.com/CBDatCMU/benchmark-scala)
-2. 🔒 Closed issue [#4](https://github.com/CBDatCMU/cluster-documentation/issues/4) in [CBDatCMU/cluster-documentation](https://github.com/CBDatCMU/cluster-documentation)
+1. 🎉 Merged PR [#1](https://github.com/icaoberg/snakemake-tutorial/pull/1) in [icaoberg/snakemake-tutorial](https://github.com/icaoberg/snakemake-tutorial)
+2. 💪 Opened PR [#1](https://github.com/icaoberg/snakemake-tutorial/pull/1) in [icaoberg/snakemake-tutorial](https://github.com/icaoberg/snakemake-tutorial)
 3. 🎉 Merged PR [#13](https://github.com/CBDatCMU/cluster-documentation/pull/13) in [CBDatCMU/cluster-documentation](https://github.com/CBDatCMU/cluster-documentation)
 <!--END_SECTION:activity-->
