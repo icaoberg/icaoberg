@@ -54,6 +54,7 @@ I enjoy modernizing legacy research software and contributing to open source. Ou
 - [Lustre Components: A Glossary](https://www.andrew.cmu.edu/user/icaoberg/post/2026-08-10-lustre-components-a-glossary/)
 - [What is Lustre?](https://www.andrew.cmu.edu/user/icaoberg/post/2026-08-10-what-is-lustre/)
 - [What is a File System?](https://www.andrew.cmu.edu/user/icaoberg/post/2026-08-08-what-is-a-file-system/)
+- [An example of a Croissant file](https://www.andrew.cmu.edu/user/icaoberg/post/2026-07-15-an-example-of-a-croissant-file/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Recent Activity
