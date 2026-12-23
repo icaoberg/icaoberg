@@ -62,7 +62,7 @@ I enjoy modernizing legacy research software and contributing to open source. Ou
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/pscedu/singularity-gnuplot/pull/2) in [pscedu/singularity-gnuplot](https://github.com/pscedu/singularity-gnuplot)
-2. 💪 Opened PR [#2](https://github.com/pscedu/singularity-gnuplot/pull/2) in [pscedu/singularity-gnuplot](https://github.com/pscedu/singularity-gnuplot)
-3. 🎉 Merged PR [#1](https://github.com/icaoberg/snakemake-tutorial/pull/1) in [icaoberg/snakemake-tutorial](https://github.com/icaoberg/snakemake-tutorial)
+1. 🎉 Merged PR [#3](https://github.com/pscedu/singularity-asciigenome/pull/3) in [pscedu/singularity-asciigenome](https://github.com/pscedu/singularity-asciigenome)
+2. 💪 Opened PR [#3](https://github.com/pscedu/singularity-asciigenome/pull/3) in [pscedu/singularity-asciigenome](https://github.com/pscedu/singularity-asciigenome)
+3. 💪 Opened PR [#13](https://github.com/pscedu/singularity-octave/pull/13) in [pscedu/singularity-octave](https://github.com/pscedu/singularity-octave)
 <!--END_SECTION:activity-->
