@@ -23,11 +23,11 @@ I enjoy modernizing legacy research software and contributing to open source. Ou
 <!-- FEATURED-PROJECTS:START -->
 | Project | Description | Language |
 |---------|-------------|----------|
+| [icaoberg.github.io](https://github.com/icaoberg/icaoberg.github.io) | icaoberg AT github DOT io | HTML |
 | [nvidia-personaplex](https://github.com/icaoberg/nvidia-personaplex) | PersonaPlex example | — |
 | [animatediff-examples](https://github.com/icaoberg/animatediff-examples) | Run AnimateDiff text-to-video on Apple Silicon (MPS): conda env, model download script and examples | Shell |
 | [py-ppt2movie](https://github.com/icaoberg/py-ppt2movie) | A simple script that converts PPT files into a movie file | Python |
 | [pittsburgh-weather](https://github.com/icaoberg/pittsburgh-weather) | Get the Pittsburgh weather | Python |
-| [python-get-forecast](https://github.com/icaoberg/python-get-forecast) | Get Pittsburgh's nightly forecast from the National Weather Service | Python |
 <!-- FEATURED-PROJECTS:END -->
 
 ## Tech Stack
